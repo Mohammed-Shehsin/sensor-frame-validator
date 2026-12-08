@@ -38,6 +38,6 @@ The sign, digits, and decimal point are ASCII characters. Exponent notation, und
 
 ## Continuous Integration
 
-The GitHub Actions workflow in `.github/workflows/tests.yml` is prepared to run on pushes, pull requests, and manual dispatch. It uses an Ubuntu runner, sets up Python 3.13, installs the package and pinned pytest test dependency with `python -m pip install ".[test]"`, then runs `python -m pytest -q`. This workflow has not been run on GitHub yet.
+The GitHub Actions workflow in `.github/workflows/tests.yml` is prepared to run on pushes, pull requests, and manual dispatch. It uses an Ubuntu runner, sets up Python 3.13, installs the package and pinned pytest test dependency with `python -m pip install ".[test]"`, then runs `python -m pytest -q`. The [Tests workflow](https://github.com/Mohammed-Shehsin/sensor-frame-validator/actions/workflows/tests.yml) passed on both a push to `main` and a manual run on `main` in October 2026.
 
 Passing tests provide evidence for the cases covered, but do not prove correctness for every possible input.
